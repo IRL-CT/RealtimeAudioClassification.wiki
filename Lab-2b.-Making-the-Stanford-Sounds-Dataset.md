@@ -8,6 +8,10 @@
    1. description
    1. geotag (Get the Geotags from the associated image: In Windows, right-click file->Properties->Details. In macOS, right-click file->Get Info)
 
+Latitude: 32° 48' 58.53" N
+
+Longitude: 117° 11' 47.628" W
+
 ## Add this to class HDD
 
 We have a portable HDD going around the class; put the files from your whole group in one folder.
