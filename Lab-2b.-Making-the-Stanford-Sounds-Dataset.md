@@ -8,3 +8,6 @@
    1. description
    1. geotag (Get the Geotags from the associated image: In Windows, right-click file->Properties->Details. In macOS, right-click file->Get Info)
 
+## Add this to class HDD
+
+We have a portable HDD going around the class; put the files from your whole group in one folder.
