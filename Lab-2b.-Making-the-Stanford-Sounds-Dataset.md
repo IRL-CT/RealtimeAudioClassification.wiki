@@ -1,3 +1,10 @@
-## You're back!
+## You're back! Now What?
 
+1. Download all the files to one of your computers.
+2. Name the files (e.g. Bikes_1.fla or Library_1.wav)
+3. Download the associated photos into the same folder. 
+4. Create text file to annotate each sound file (e.g. Bikes_1.txt), and include:
+a. tags (3), 
+b. description
+c. geotag (Get the Geotags from the associated image: In Windows, right-click file->Properties->Details. In macOS, right-click file->Get Info)
 
