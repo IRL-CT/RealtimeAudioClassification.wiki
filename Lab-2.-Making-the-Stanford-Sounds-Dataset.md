@@ -44,3 +44,5 @@ Download the snapshots from the phone and the audio files. The synchronized time
 ## Go Forth
 
 Go collect data!
+
+-->[NEXT](Lab-2b.-Making-the-Stanford-Sounds-Dataset)
