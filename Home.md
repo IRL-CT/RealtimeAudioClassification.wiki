@@ -28,6 +28,6 @@ Lab 4. Making stuff interactive
 
 ## Lecture Slides
 
-Introduction
+[Introduction](pdfs/Day1IntroductionToNeuralNets.pdf)
 
-[The Bitter Lesson](images/Day1bBitterLesson.pdf)
+[The Bitter Lesson](pdfs/Day1bBitterLesson.pdf)
