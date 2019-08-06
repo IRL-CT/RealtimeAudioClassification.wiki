@@ -4,4 +4,6 @@
 
 [Lab 2. Making Datasets](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Lab-2.-Making-the-Stanford-Sounds-Dataset)
 
+[Github Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
+
 [Cheatsheets for Python, Jupyter, etc.](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Cheat-sheets-for-Python,-Jupyter,-etc.)
