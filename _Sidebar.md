@@ -1,3 +1,4 @@
+[Home](Home)
 [Lab 0. Setting Up](Lab-0.-Setting-up)
 
 [Lab 1. Cats vs. Dogs](Lab-1.-Cats-and-Dogs--binary-classification)
