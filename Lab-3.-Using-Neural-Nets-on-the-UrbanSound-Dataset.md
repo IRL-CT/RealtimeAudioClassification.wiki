@@ -12,6 +12,13 @@ The program will warn you if it will overwrite any files you have. One basic way
 XXXX:01_Spectrum Generation xxxx$ mv Standard.SpecVar WendyStandard.SpecVar
 ````
 
+## Install IPY Widgets
+
+To enable the pulldown menus for the new .ipynb files, install ipy widgets:
+
+```` shell
+conda install -c conda-forge ipywidgets
+````
 
 ## The UrbanSound dataset
 
