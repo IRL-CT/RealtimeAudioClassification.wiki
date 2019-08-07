@@ -12,6 +12,8 @@ The program will warn you if it will overwrite any files you have. One basic way
 XXXX:01_Spectrum Generation xxxx$ mv Standard.SpecVar WendyStandard.SpecVar
 ````
 
+Git should update the files in the repository but leave your own files alone unless they have the same name as files that are in the repository.
+
 ## Install IPY Widgets
 
 To enable the pulldown menus for the new .ipynb files, install [ipy widgets](https://ipywidgets.readthedocs.io/en/latest/user_install.html):
