@@ -22,7 +22,7 @@ In this workshop, we will teach you how to design audio classifiers using neural
 
 [Lab 2. Making the Stanford Sounds Dataset](Lab-2.-Making-the-Stanford-Sounds-Dataset)
 
-Lab 3. Urban Sounds Dataset--audio recognition
+[Lab 3. Urban Sounds Dataset](Lab-3.-Using-Neural-Nets-on-the-UrbanSound-Dataset)
 
 Lab 4. Making stuff interactive
 
