@@ -1,3 +1,4 @@
+(Make sure you do this after then first half of this lab.)
 ## You're back! Now What?
 
 1. Download all the files to one of your computers.
