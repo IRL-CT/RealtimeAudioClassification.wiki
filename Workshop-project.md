@@ -20,3 +20,6 @@ No ideas on what to do? Here are some ideas that David and I have that we think 
 
 After lunch, we will have people pitch ideas that they have for projects, and team up.
 
+## Make a branch of the Github repository for your project
+
+This will make it easier for you to use the tools we've provided but take things in the direction your project demands!
