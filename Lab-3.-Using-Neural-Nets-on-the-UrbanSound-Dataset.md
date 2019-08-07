@@ -38,7 +38,7 @@ As with Cats Vs. Dogs, the process for performing classification is:
 
 ### Organizing Data
 
-The UrbanSound dataset comes with most of the data in a folder called 'data'. To see the same notebook code that we used in Cats Vs Dogs, the folders in 'UrbanSound/data' need to be moved up a level so that the directory tree structure looks like this:
+The UrbanSound dataset comes with most of the data in a folder called `data`. To see the same notebook code that we used in Cats Vs Dogs, the folders in `UrbanSound/data` need to be moved up a level so that the directory tree structure looks like this:
 
 ``` shell
 .
