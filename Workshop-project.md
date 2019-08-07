@@ -8,7 +8,7 @@ No ideas on what to do? Here are some ideas that David and I have that we think 
 * Try different CNNs or other models besides ResNet18
 * Experiment with other color spectrum mappings for the Spectrographs
 * Experiment with using standard Spectrograms instead of Mel Frequency Spectrograms
-* Compare using the Stanford Sounds Dataset to UrbanSound (or UrbanSound+Stanford Sounds)
+* Compare using the [Stanford Sounds Dataset](https://github.com/FAR-Lab/StanfordSoundDataset) to UrbanSound (or UrbanSound+Stanford Sounds)
 
 ### Applications
  * Make a recognizer that can tell if people are saying yes or no
@@ -23,3 +23,7 @@ After lunch, we will have people pitch ideas that they have for projects, and te
 ## Make a branch of the Github repository for your project
 
 This will make it easier for you to use the tools we've provided but take things in the direction your project demands!
+
+## Project Show and Tell
+
+Project show and tell is planned for Friday after lunch, before the closing Happy Hour.
