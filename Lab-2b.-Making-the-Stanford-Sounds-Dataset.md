@@ -1,4 +1,4 @@
-(Make sure you do this after then first half of this lab.)
+(Make sure you do this after the [first half of this lab](Lab-2.-Making-the-Stanford-Sounds-Dataset).)
 ## You're back! Now What?
 
 1. Download all the files to one of your computers.
