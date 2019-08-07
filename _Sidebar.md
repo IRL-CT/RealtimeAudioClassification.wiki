@@ -12,4 +12,4 @@
 
 [Github Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
 
-[Cheatsheets for Python, Jupyter, etc.](https://github.com/FAR-Lab/RealtimeAudioClassification/wiki/Cheat-sheets-for-Python,-Jupyter,-etc.)
+[Cheatsheets for Python, Jupyter, etc.](Cheat-sheets-for-Python,-Jupyter,-etc.)
