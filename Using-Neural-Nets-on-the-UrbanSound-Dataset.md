@@ -37,14 +37,14 @@ The UrbanSound dataset comes with most of the data in a folder called 'data'. To
     └── street_music
 ````
 
-## Generating Spectrums
+### Generating Spectrums
 The next step is to compute images from the audio data.
 
 The notebook `GeneratingSpectrums2.ipynb` in the `01_Spectrum Generation` folder will allow you to select which dataset in the 'AudioData' folder you wish to use.
 
 Another update to `GeneratingSpectrums2.ipynb`, is that you can select your Spectrum Variables file. You can add to the ``Standard.SpecVar`` by using `SpectrumsSettingTool2.ipynb`, playing with Spectrum settings, and saving them.
 
-## Training the Neural Network
+### Training the Neural Network
 
 As before, we will be using a the [ResNet CNN](https://www.mathworks.com/help/deeplearning/ref/resnet18.html).
 
@@ -52,13 +52,13 @@ Please open the notebook `TrainingResNets2` in the folder `02_Training`. This no
 
 The training will take much longer than Cats vs. Dogs, especially if you enable training on all variables instead of just the last layer.
 
-## Running the Neural Net (Inference)
+### Running the Neural Net (Inference)
 
 Try out your neural net using `ResNetInferenceInteractive` in the folder `03_Running`! Does it work as well as Cats vs. Dogs? Why or why not?
 
 As promised, this version of the Inference functions provides more details on how the code **responds** to the inferences made by the neural net than `ResNetInference` . 
 
-## Try this with the Stanford Sounds Dataset
+## Train a NN with the Stanford Sounds Dataset
 
 Try this again with the Stanford Sounds Dataset! Also, feel free to pad the sounds from that dataset with other sounds from [Freesound](https://datasets.freesound.org/fsd/). 
  
