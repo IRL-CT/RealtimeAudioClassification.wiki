@@ -14,7 +14,7 @@ XXXX:01_Spectrum Generation xxxx$ mv Standard.SpecVar WendyStandard.SpecVar
 
 ## Install IPY Widgets
 
-To enable the pulldown menus for the new .ipynb files, install ipy widgets:
+To enable the pulldown menus for the new .ipynb files, install [ipy widgets](https://ipywidgets.readthedocs.io/en/latest/user_install.html):
 
 ```` shell
 conda install -c conda-forge ipywidgets
