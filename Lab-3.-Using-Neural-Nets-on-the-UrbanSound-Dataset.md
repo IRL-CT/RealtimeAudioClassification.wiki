@@ -82,10 +82,5 @@ As promised, this version of the Inference functions provides more details on ho
 
 ## Train a NN with the Stanford Sounds Dataset
 
-Try this again with the Stanford Sounds Dataset! Also, feel free to pad the sounds from that dataset with other sounds from [Freesound](https://datasets.freesound.org/fsd/). 
+Try this again with the [Stanford Sounds Dataset](https://github.com/FAR-Lab/StanfordSoundDataset/)! Also, feel free to pad the sounds from that dataset with other sounds from [Freesound](https://datasets.freesound.org/fsd/). 
  
-[Converting CSV labelled dataset to folders](Converting-CSV-datasets-into-folders)
-
-[Sharing/Exporting your model](Sharing-your-results)
-
-[Making a Audio Dataset from a Video Dataset](Making-audio-dataset-from-a-video-dataset)
