@@ -18,6 +18,6 @@ We have a portable HDD going around the class; put the files from your whole gro
 
 ## Here is the resulting dataset!
 
-[https://github.com/FAR-Lab/StanfordSoundDataset]
+[Stanford Sound Dataset](https://github.com/FAR-Lab/StanfordSoundDataset)
 
 Check it out and let us know if anything is missing.
