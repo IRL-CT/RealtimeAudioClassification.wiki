@@ -11,7 +11,7 @@ Take a little time to look at the number of files, and look at some of the files
 
 As with Cats Vs. Dogs, the process for performing classification is:
 
-Organizing Data -> Generating Spectrums -> Training the Neural Network -> Running the Neural Net. 
+[Organizing Data](#) -> Generating Spectrums -> Training the Neural Network -> Running the Neural Net. 
 
 
 ### Organizing Data
