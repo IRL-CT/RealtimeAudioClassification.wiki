@@ -1,3 +1,18 @@
+## Update to get new lab files
+
+In your terminal, change to the directory where you keep your workshop repository. Use `git pull` to get the new files. 
+
+````shell 
+XXXX:01_Spectrum Generation xxxx$ git pull
+````
+
+The program will warn you if it will overwrite any files you have. One basic way to make sure that nothing gets overwritten is to rename your files.
+
+````shell 
+XXXX:01_Spectrum Generation xxxx$ mv Standard.SpecVar WendyStandard.SpecVar
+````
+
+
 ## The UrbanSound dataset
 
 For this lab, we're repeating the process we used for Cats vs. Dogs. but using the [UrbanSound Dataset](https://urbansounddataset.weebly.com). If you would like, you will have the option of retraining the whole network instead of just the last layer; this will take a longer time.
