@@ -11,7 +11,7 @@ Take a little time to look at the number of files, and look at some of the files
 
 As with Cats Vs. Dogs, the process for performing classification is:
 
-[Organizing Data](#) -> Generating Spectrums -> Training the Neural Network -> Running the Neural Net. 
+[Organizing Data](#organizing-data) -> [Generating Spectrums](#generating-spectrums] -> [Training the Neural Network](#training-the-neural-network) -> [Running the Neural Net](#running-the-neural-network). 
 
 
 ### Organizing Data
@@ -67,4 +67,3 @@ Try this again with the Stanford Sounds Dataset! Also, feel free to pad the soun
 [Sharing/Exporting your model](Sharing-your-results)
 
 [Making a Audio Dataset from a Video Dataset](Making-audio-dataset-from-a-video-dataset)
-
