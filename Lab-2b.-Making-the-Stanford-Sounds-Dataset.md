@@ -17,6 +17,7 @@ Longitude: 117° 11' 47.628" W
 We have a portable HDD going around the class; put the files from your whole group in one folder.
 
 ## Here is the resulting dataset!
+We've compiled everyone's sounds. Where possible, we included .txt and image files with the same name as the sound files each are describing.
 
 [Stanford Sound Dataset](https://github.com/FAR-Lab/StanfordSoundDataset)
 
