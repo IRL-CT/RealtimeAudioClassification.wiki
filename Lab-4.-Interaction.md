@@ -8,3 +8,7 @@ In the `Interaction.ipynb` file in `05_Interaction`, we have a bunch of input an
 
 As an exercise, modify Cats vs. Dogs so that something fun happens if the sound heard by the mic is a Cat or a Dog! 
 
+## Useful resources
+
+[IPY Widgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20List.html)
+[Music 21](https://web.mit.edu/music21/)
