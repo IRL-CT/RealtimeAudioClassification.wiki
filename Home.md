@@ -24,7 +24,7 @@ In this workshop, we will teach you how to design audio classifiers using neural
 
 [Lab 3. Urban Sounds Dataset](Lab-3.-Using-Neural-Nets-on-the-UrbanSound-Dataset)
 
-Lab 4. Making stuff interactive
+[Lab 4. Making stuff interactive](https://github.com/FAR-Lab/RealtimeAudioClassification/wiki/Lab-4.-Interaction)
 
 ## Lecture Slides
 
