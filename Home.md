@@ -31,3 +31,7 @@ In this workshop, we will teach you how to design audio classifiers using neural
 [Introduction](pdfs/Day1IntroductionToNeuralNets.pdf)
 
 [The Bitter Lesson](pdfs/Day1bBitterLesson.pdf)
+
+[]()
+
+[The UrbanSound Dataset](Day2bUrbanSoundsDataset.pdf)
