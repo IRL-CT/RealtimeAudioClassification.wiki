@@ -10,7 +10,7 @@ As an exercise, modify Cats vs. Dogs so that something fun happens if the sound 
 
 ## Musical coloring
 
-We can try using the emotional transforms from [this Intel project](https://software.intel.com/en-us/articles/hands-on-ai-part-21-emotion-based-music-transformation)([GitHub link](https://github.com/datamonsters/intel-ai-developer-journey) to color musical outputs
+We can try using the emotional transforms from [this Intel project](https://software.intel.com/en-us/articles/hands-on-ai-part-21-emotion-based-music-transformation)([GitHub link](https://github.com/datamonsters/intel-ai-developer-journey)) to color musical outputs of existing songs
 
 ## Try ModelZoo
 
