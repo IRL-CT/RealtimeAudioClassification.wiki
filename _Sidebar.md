@@ -10,7 +10,7 @@
 
 [Lab 3. UrbanSound](Lab-3.-Using-Neural-Nets-on-the-UrbanSound-Dataset)
 
-Lab 4. Interaction
+[Lab 4. Interaction](https://github.com/FAR-Lab/RealtimeAudioClassification/wiki/Lab-4.-Interaction)
 
 [Workshop Project](Workshop-project)
 
