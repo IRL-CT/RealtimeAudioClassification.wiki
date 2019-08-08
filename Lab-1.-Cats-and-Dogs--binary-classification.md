@@ -1,5 +1,5 @@
 ## The Cats vs. Dogs dataset
-Let us look at the files in the audio data set folders we [previously downloaded](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Lab-0.-Setting-up#download-datasets).
+Let us look at the files in the audio data set folders we [previously downloaded](Lab-0.-Setting-up#download-datasets).
 
 ### The Data
 The Cats-Vs-Dogs dataset is a simple audio at a set that has two classes, sounds of cats meowing and of dogs barking. The data was created to have an easy binary example of how classification can work. The data set is a bout 1.5Gb large and has samples of varying length. The samples are all wav files with at least 16bit and at least 44.1 kHz sampling rate. Most will have a sampling rate of 48 kHz and a bit depth off 24bit.
@@ -142,14 +142,15 @@ It helps to get an intuitive feeling for how the sounds get translated to spectr
 
 Using online datasets such as [Kaggle](https://www.kaggle.com/tags/audio-data), [AudioSet](https://research.google.com/audioset/), [Freesound](https://datasets.freesound.org/fsd/) and [Mivia](https://mivia.unisa.it/datasets/audio-analysis/mivia-audio-events/), (and others!) find sounds to create your own audio classification task. Target having ~125 samples of each of two categories. 
  
-[Converting CSV labelled dataset to folders](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Converting-CSV-datasets-into-folders)
+[Converting CSV labelled dataset to folders](Converting-CSV-datasets-into-folders)
 
-[Sharing/Exporting your model](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Sharing-your-results)
+[Sharing/Exporting your model](Sharing-your-results)
 
-[Making a Audio Dataset from a Video Dataset](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Making-audio-dataset-from-a-video-dataset)
+[Making a Audio Dataset from a Video Dataset](Making-audio-dataset-from-a-video-dataset)
 
 Modify the Cats vs. Dog python notebook inputs to try out your own classification! What works better? What doesn't work as well? Post your learnings on the workshop Discord!
 
 ## Bonus task: Check out the computer vision version of Cats vs. Dogs!
 
-This is the canonical tutorial of the basic binary classification tasks: https://towardsdatascience.com/image-classifier-cats-vs-dogs-with-convolutional-neural-networks-cnns-and-google-colabs-4e9af21ae7a8
+This is the canonical tutorial of the basic binary classification tasks: 
+[Cats vs. Dogs (CV)](https://towardsdatascience.com/image-classifier-cats-vs-dogs-with-convolutional-neural-networks-cnns-and-google-colabs-4e9af21ae7a8)

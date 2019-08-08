@@ -1,6 +1,6 @@
 # Join the workshop Discord group, ccrma_nn4a
 
-The invite code for the workshop Discord is: https://discord.gg/Wqz39d
+The invite code for the workshop Discord is: (contact us for a new link)
 
 You can either use the online Discord page (https://discordapp.com/) or download the app.
 
@@ -46,7 +46,7 @@ To *run* the code in the cell, you can click on the button on the top that says 
 
 This will run this cell and select the cell below. If you want to run multiple cells in succession, you can press `shift + return` a few times to quickly run the whole notebook.
 
-If you followed the setup steps to [install the packages](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Lab-0.-Setting-up) and [download the data-set](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Lab-0.-Setting-up#download-datasets), then we can proceed in running the relevant code.
+If you followed the setup steps to [install the packages](Lab-0.-Setting-up) and [download the data-set](Lab-0.-Setting-up#download-datasets), then we can proceed in running the relevant code.
 
 
 ## Download datasets

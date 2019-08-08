@@ -20,14 +20,14 @@ In this workshop, we will teach you how to design audio classifiers using neural
 
 [Lab 1. Cats and Dogs--binary classification](Lab-1.-Cats-and-Dogs--binary-classification)
 
-[Lab 2. Making the Stanford Sounds Dataset](https://github.com/DavidGoedicke/RealtimeAudioClassification/wiki/Lab-2.-Making-the-Stanford-Sounds-Dataset)
+[Lab 2. Making the Stanford Sounds Dataset](Lab-2.-Making-the-Stanford-Sounds-Dataset)
 
-Lab 3. Urban Sounds Dataset--audio recognition
+[Lab 3. Urban Sounds Dataset](Lab-3.-Using-Neural-Nets-on-the-UrbanSound-Dataset)
 
-Lab 4. Making stuff interactive
+[Lab 4. Making stuff interactive](https://github.com/FAR-Lab/RealtimeAudioClassification/wiki/Lab-4.-Interaction)
 
 ## Lecture Slides
 
-Introduction
+[Introduction](pdfs/Day1IntroductionToNeuralNets.pdf)
 
-[The Bitter Lesson](images/Day1bBitterLesson.pdf)
+[The Bitter Lesson](pdfs/Day1bBitterLesson.pdf)
