@@ -26,7 +26,8 @@ We can try using the emotional transforms from [this Intel project](https://soft
 
 [IPY Widgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20List.html)
 
-[Music 21](https://web.mit.edu/music21/)
+[Music 21](https://web.mit.edu/music21/)[[GitHub](https://github.com/cuthbertLab/music21)] Toolkit for Computer-Aided Musicology 
+
 
 [Google Magenta](https://magenta.tensorflow.org) [[GitHub](https://github.com/tensorflow/magenta)] An open source research project exploring the role of machine learning as a tool in the creative process
 
