@@ -17,7 +17,7 @@ We can also try using other pre-trained models from [Model Zoo](https://modelzoo
 
 In the `Musical_Interaction.ipynb` file in `05_Interaction`, we show more examples of how to synthesize and output midi files.
 
-### Musical coloring
+### Musical coloring (work in progress)
 
 We can try using the emotional transforms from [this Intel project](https://software.intel.com/en-us/articles/hands-on-ai-part-21-emotion-based-music-transformation)([GitHub link](https://github.com/datamonsters/intel-ai-developer-journey)) to color musical outputs of existing songs
 
