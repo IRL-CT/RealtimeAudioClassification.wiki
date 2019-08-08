@@ -11,4 +11,5 @@ As an exercise, modify Cats vs. Dogs so that something fun happens if the sound 
 ## Useful resources
 
 [IPY Widgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20List.html)
+
 [Music 21](https://web.mit.edu/music21/)
