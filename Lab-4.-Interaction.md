@@ -14,7 +14,7 @@ We can try using the emotional transforms from [this Intel project](https://soft
 
 ## Try ModelZoo
 
-We can also try using other pre-trained models from [Model Zoo](https://modelzoo.co)
+We can also try using other pre-trained models from [Model Zoo](https://modelzoo.co), both as recognition/classification engines, and also as bases for last-layer retraining.
 
 
 
