@@ -8,9 +8,15 @@ In the `Interaction.ipynb` file in `05_Interaction`, we have a bunch of input an
 
 As an exercise, modify Cats vs. Dogs so that something fun happens if the sound heard by the mic is a Cat or a Dog! 
 
+## Musical coloring
+
+We can try using the emotional transforms from [this Intel project](https://software.intel.com/en-us/articles/hands-on-ai-part-21-emotion-based-music-transformation)([GitHub link](https://github.com/datamonsters/intel-ai-developer-journey) to color musical outputs
+
 ## Try ModelZoo
 
 We can also try using other pre-trained models from [Model Zoo](https://modelzoo.co)
+
+
 
 ## Useful resources
 
