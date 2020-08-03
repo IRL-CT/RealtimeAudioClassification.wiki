@@ -153,5 +153,5 @@ Modify the Cats vs. Dog python notebook inputs to try out your own classificatio
 
 ## Bonus task: Check out the computer vision version of Cats vs. Dogs!
 
-This is the canonical tutorial of the basic binary classification tasks: 
+This binary classification of audio tasks is an homage to the canonical tutorial of the basic binary classification tasks: 
 [Cats vs. Dogs (CV)](https://towardsdatascience.com/image-classifier-cats-vs-dogs-with-convolutional-neural-networks-cnns-and-google-colabs-4e9af21ae7a8)
