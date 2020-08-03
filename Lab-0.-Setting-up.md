@@ -23,7 +23,7 @@ Before we start, please make sure that git is installed. There is the [GitHub De
 
 Here is a [cheat sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/) if you need help with UNIX commands.
 
-Here is another [cheat sheet](https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) for GIT command line instructions.
+Here is another [GitHub cheat sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf) and a [GIT Command Line cheat sheet](https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html).
 
 
 ## Installing software tools and libraries
