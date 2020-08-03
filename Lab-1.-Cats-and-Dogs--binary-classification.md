@@ -131,6 +131,10 @@ Using online datasets such as [Kaggle](https://www.kaggle.com/tags/audio-data), 
 
 Modify the Cats vs. Dog python notebook inputs to try out your own classification! What works better? What doesn't work as well? Post your learnings on the workshop Discord!
 
+## Push your changes to your Github repo
+
+To push changes onto Github, you will need to 'git add', 'git commit', and then 'git push' your changes. See [here] (https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) for more details on how to do this.
+
 ## Bonus task: Check out the computer vision version of Cats vs. Dogs!
 
 This binary classification of audio tasks is an homage to the canonical tutorial of the basic binary classification tasks: 
