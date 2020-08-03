@@ -27,16 +27,16 @@ Here is a [cheat sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/
 ## Installing software tools and libraries
 Before we can use these project files, we have to install a few tools and software libraries.
 
-1. [Install Jupyter Notebooks](https://jupyter.readthedocs.io/en/latest/install/notebook-classic.html). (Some might already have prepared that)
-2. Start Jupyter notebooks in the folder that you cloned to with you downloaded the Git Hub Repository (i.e. in the folder you just downloaded).
+1. [Install Jupyter Notebooks](https://jupyter.readthedocs.io/en/latest/install/notebook-classic.html). (Skip this step if you already have Jupyter Notebooks installed.)
+2. Start Jupyter notebooks in the RealtimeAudioClassification folder that you recently cloned.
 3. Within Jupyter, navigate to the folder `00_Setup` and open the Notebook inside. The notebook is called `Setup.ipynb`. 
 4. Follow the steps inside that notebook to install and test the software libraries we need for this workshop.
 
 
 ## How to use Jupyter Notebooks
-The main ["IDE"](https://en.wikipedia.org/wiki/Integrated_development_environment) that we will be using this week are Jupyter Notebooks. Jupyter Notebooks is great to try out different code snippets to selectively debug the code you are writing.
+Jupyter Notebooks are the main ["IDE"](https://en.wikipedia.org/wiki/Integrated_development_environment) that we will be using in this workshop. Jupyter Notebooks is great to try out different code snippets, and to selectively debug the code you are writing.
 
-Everything in these notebooks resolves around cells. The current active cell has a blue or green stripe on the left side. ([Why green or blue? Look here!](https://medium.com/ibm-data-science-experience/back-to-basics-jupyter-notebooks-dfcdc19c54bc)) Normally a cell contains a section of code that is executed together, e.g. We often define each function in its own cell.
+Everything in these notebooks resolves around cells. The current active cell has a blue or green stripe on the left side. ([Why green or blue? Look here!](https://medium.com/ibm-data-science-experience/back-to-basics-jupyter-notebooks-dfcdc19c54bc)) Normally a cell contains a section of code that is executed together. For example, we often define each function in its own cell.
 
 ![Example Image of how a cell looks like.](images/ExampleCell.png)
 
