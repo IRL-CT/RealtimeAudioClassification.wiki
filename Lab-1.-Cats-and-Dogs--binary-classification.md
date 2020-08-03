@@ -74,17 +74,17 @@ By the end of this step, we have images made of all of the sounds in main folder
 
 ## Training the Neural Network
 
-We will be using a the [ResNet CNN](https://www.mathworks.com/help/deeplearning/ref/resnet18.html), which was pretrained. on more than a million images from the ImageNet database. Basically, this is a generic CNN that has been trained to "see," and we retrain the last layer of the network to find differences in the Spectrograms.
+We will be using at the [ResNet CNN](https://www.mathworks.com/help/deeplearning/ref/resnet18.html), which was pretrained on more than a million images from the ImageNet database. Basically, this is a generic CNN that has been trained to "see." We will retrain the last layer of this network to find differences in our Spectrograms.
 
 Please open the notebook `TrainingResNet` in the folder `02_Training`. (See the previous set for an example of how to run a Jupiter Notebook.)
 
 ### Start the Notebook running
-Try to run the whole notebook, either by clicking `Run` a couple of times or by clicking on the menu item `Cell` and selecting `Run All`. The complete execution will probably take a while. It can up to 30 minutes depending on your computers speed number of cores. 
+Try to run the whole notebook, either by clicking `Run` a couple of times or by clicking on the menu item `Cell` and selecting `Run All`. The complete execution will probably take a while. (It can take up to 30 minutes depending on your computers speed and number of cores.)
 
 ### Look at the code in the Notebook
 While the code is running, we have take some time to go through the notebook and understand what is going on.
 
-Here are a few interesting sections to look at.
+Here are a few interesting sections to look at:
 
 
 **Parameters**
