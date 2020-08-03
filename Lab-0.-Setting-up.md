@@ -50,6 +50,6 @@ If you followed the setup steps to [install the packages](Lab-0.-Setting-up) and
 
 
 ## Download datasets
-For the first lab, we will use [our very own Cats-Vs-Dogs](Cats-Vs-Dogs) dataset. We will be distributing this dataset in person directly, through [Dropbox](https://www.dropbox.com/sh/pgy6tn4ugbfag0j/AADuiHrW-XgbwCDqiKUrMQ6Na?dl=0), USB-stick or AirDrop. 
+For the first lab, we will use [our very own Cats-Vs-Dogs](Cats-Vs-Dogs) dataset. Download the dataset here: [Cats vs Dogs](https://www.dropbox.com/sh/pgy6tn4ugbfag0j/AADuiHrW-XgbwCDqiKUrMQ6Na?dl=0). 
 
-When these datasets are finished downloading or copying to the computer, unzip and move them to the ``AudioData/`` folder in your workshop repository folder. Any Dataset you might want to train on later should go in there to make the use of the existing scripts easy. 
+After downloading the dataset, unzip and move the files to the ``AudioData/`` folder in your workshop repository folder. Any Dataset you might want to train on later should also go in the AudioData folder to make the easiest use of the existing scripts. 
