@@ -23,6 +23,8 @@ Before we start, please make sure that git is installed. There is the [GitHub De
 
 Here is a [cheat sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/) if you need help with UNIX commands.
 
+Here is another [cheat sheet](https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) for GIT command line instructions.
+
 
 ## Installing software tools and libraries
 Before we can use these project files, we have to install a few tools and software libraries.
