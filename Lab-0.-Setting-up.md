@@ -27,7 +27,7 @@ For help with the commands, here is a [cheat sheet](https://www.git-tower.com/bl
 ## Installing software tools and libraries
 Before we can use these project files, we have to install a few tools and software libraries.
 
-1. [Install Jupyter Notebooks](https://jupyter.readthedocs.io/en/latest/install.html). (Some might already have prepared that)
+1. [Install Jupyter Notebooks](https://jupyter.readthedocs.io/en/latest/install/notebook-classic.html). (Some might already have prepared that)
 2. Start Jupyter notebooks in the folder that you cloned to with you downloaded the Git Hub Repository (i.e. in the folder you just downloaded).
 3. Within Jupyter, navigate to the folder `00_Setup` and open the Notebook inside. The notebook is called `Setup.ipynb`. 
 4. Follow the steps inside that notebook to install and test the software libraries we need for this workshop.
