@@ -11,7 +11,7 @@ While high bit depth is not as important (noise is a good thing for neural nets)
 This data set was collected from [freesound.org](freesound.org). Most of the sounds are under public license and have been recorded on very different audio gear, in different contexts etc. 
 
 ### Data Structure
-We define classes of data by sorting different classes into different folders; data that should be classified in the same class are put in the same file folder. If you later want to change the classifications of things you want to distinguish, you just change the data file in the folders.
+We define classes of data by sorting different classes into different folders; data that should be classified in the same class are put in the same file folder. Any class should be placed into the ``AudioData`` folder.
 
 For Cats vs. Dogs, the data folders look like this:
 ``` shell
@@ -59,10 +59,7 @@ In [*]: # This code is being executed but has not finished.
 
 In [1]: #This code block is finished and was the first one to finish. 
 ```
-
-Now, run the 3rd cell,  which loads the Spectrum Variables file. A text box should appear asking you to "Please type filename without the file ending here". 
-
-In the textbox, type in ``Standard`` and press return to designate that the `Standard.SpecVar` file in the local folder should be used.  (What the different variables mean, and how to change it is covered in Lab 2.) 
+The third cell will start the processing and convert the audio data into spectrograms.  
 
 ![How to load a Spec file.](images/SpecFileLoad.png)
 
