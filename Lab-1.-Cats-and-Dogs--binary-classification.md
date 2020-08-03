@@ -70,10 +70,11 @@ By the end of this step, we have images made of all of the sounds in the `Genera
 
 We will be using at the [ResNet CNN](https://www.mathworks.com/help/deeplearning/ref/resnet18.html), which was pretrained on more than a million images from the ImageNet database. Basically, this is a generic CNN that has been trained to "see." We will retrain the last layer of this network to find differences in our Spectrograms.
 
-Please open the notebook `TrainingResNet` in the folder `02_Training`. (See the previous set for an example of how to run a Jupiter Notebook.)
+Please open the notebook `Training the Network` in the folder `02_Training`. (See the previous set for an example of how to run a Jupiter Notebook.)
 
 ### Start the Notebook running
-Try to run the whole notebook, either by clicking `Run` a couple of times or by clicking on the menu item `Cell` and selecting `Run All`. The complete execution will probably take a while. (It can take up to 30 minutes depending on your computers speed and number of cores.)
+
+Run the first two cells in that notebook. You should now see a list selection of both cats and dogs. Check both boxes and run the rest of the cells in that notebook. This will load in the data and train the network. The complete execution will probably take a while. (It can take up to 30 minutes depending on your computers speed and number of cores.)
 
 ### Look at the code in the Notebook
 While the code is running, we have take some time to go through the notebook and understand what is going on.
@@ -83,31 +84,16 @@ Here are a few interesting sections to look at:
 
 **Parameters**
 
-Just like in the previous step, we define the important parameters for training the network at the beginning.
-
-By leaving the variable `SPECTRUM_IMAGES_CLASSES_TEST` empty we create automatically a test and training data set with a 80%/20% ratio split. 
-```python
-SPECTRUM_IMAGES_CLASSES_TRAIN = '../GeneratedData/Cats-Vs-Dogs/'
-SPECTRUM_IMAGES_CLASSES_TEST = ''
-INPUT_RESOLUTION = 224
-```
-The following section then loads the data from the specified folder and looks for the classes of the data based on the sub-folders. The script reports the classes it found and if it used an 80%/20% split or not.
-
-```shell
-Using one data set and separating them with an 80%/20% split
-['Cats', 'Dogs']
-```
 
 The **Preview sample training images** cells takes an entire training batch of images and displays them with their respective labels. Have a look and verify that indeed you see spectrograph images that look similar to what you saw earlier.
-
 
 The **Training the network** cell is the main cell which will take the longest to compute (5-10 minutes) and actually trains the network. 
 
 The **Post training analytics** cells then assess the performance of the newly trained neural network.
 
-In the '# Print predicted and acual labels for Spectragrams' cell, we load a batch of images and display both the ground truth and the predicted value. This is super valuable to look at as you can sometimes issue especially when the network consistently classifies something wrong.
+In the '# Print predicted and actual labels for Spectragrams' cell, we load a batch of images and display both the ground truth and the predicted value. This is super valuable to look at as you can sometimes issue especially when the network consistently classifies something wrong.
 
-The '# Network analytics' cell runs the complete test dataset through the algorithm, produces a confusion matrix and calculates accuracies. When this notebook is done, you should see values like this.
+The '# Network analytics' cell runs the complete test dataset through the algorithm, produces a confusion matrix and calculates accuracy. When this notebook is done, you should see values like this.
 
 ![ExampleConfusionMatrix](images/confusionmatrix.png)
 
@@ -118,9 +104,9 @@ In this step, we basically put the neural net to a real-world test. We let the n
 
 This involves creating an audio buffer that we continually update with information from the microphone, then creating an image and running it through the neural net. This happens as fast as possible over and over again.
 
-The underlying Python code is a bit more complex; Lab 3 will address the details on that. For now, we have a simple Jupyter Notebook that just lets us test our network. So, please open the notebook `ResNetInference` in the folder `03_Running`. 
+The underlying Python code is a bit more complex; Lab 3 will address the details on that. For now, we have a simple Jupyter Notebook that just lets us test our network. So, please open the notebook `Inference` in the folder `03_Running`. 
 
-When you run the first two cells you will see that the program will run for 30 seconds and display the most relevant class in the output window.
+When you run the first two cells you will see that the program will run for 30 seconds and display the most relevant class below the cell.
 
 ```python
 RTA.RunProgram(targetLength=30,k=1)
@@ -129,7 +115,7 @@ You can run the second cell over and over again. Better, however, is to change t
 
 ## Explore the data
 
-It helps to get an intuitive feeling for how the sounds get translated to spectrograms. Use `SpectrumsSettingsTool.inpy` from the `01_Spectrum Generation` folder to explore the mapping between the sound and the image of the spectrograms.
+It helps to get an intuitive feeling for how the sounds get translated to spectrograms. Use `Spectrums Settings Exploration.inpy` from the `01_Spectrum Generation` folder to explore the mapping between the sound and the image of the spectrograms.
 
 
 
