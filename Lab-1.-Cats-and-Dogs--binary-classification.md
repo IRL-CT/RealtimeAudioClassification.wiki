@@ -133,7 +133,7 @@ Modify the Cats vs. Dog python notebook inputs to try out your own classificatio
 
 ## Push your changes to your Github repo
 
-To push changes onto Github, you will need to 'git add', 'git commit', and then 'git push' your changes. See [here] (https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) for more details on how to do this.
+To push changes onto Github, you will need to `git add`, `git commit`, and then `git push` your changes. See [here] (https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) for more details on how to do this.
 
 ## Bonus task: Check out the computer vision version of Cats vs. Dogs!
 
