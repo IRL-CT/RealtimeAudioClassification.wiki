@@ -61,13 +61,10 @@ In [1]: #This code block is finished and was the first one to finish.
 ```
 The third cell will start the processing and convert the audio data into spectrograms.  
 
-![How to load a Spec file.](images/SpecFileLoad.png)
-
-Press run (or `shift+return`) to run all the other cells on the page.
 
 To check if it's done, look at the `In [*]:` box in the top left corner of the cell. If it turns into a number, it is finished. The last step will take several minutes, and may generate warning messages even if everything is working.
 
-By the end of this step, we have images made of all of the sounds in main folder.
+By the end of this step, we have images made of all of the sounds in the `GeneratedData` folder.
 
 ## Training the Neural Network
 
