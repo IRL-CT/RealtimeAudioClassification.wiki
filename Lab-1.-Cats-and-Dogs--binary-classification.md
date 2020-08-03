@@ -16,9 +16,9 @@ We define classes of data by sorting different classes into different folders; d
 For Cats vs. Dogs, the data folders look like this:
 ``` shell
 AudioData/
-└── Cats-Vs-Dogs
-    ├── Cats
-    └── Dogs
+└── Cats
+└── Dogs
+ 
 ````
 
 Take a little time to look at the number of files, and try playing at some of the files. How many files are there? How big are they? Are they tightly clipped around barks and meows?
