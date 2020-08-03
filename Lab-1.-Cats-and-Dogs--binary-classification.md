@@ -2,17 +2,16 @@
 Let us look at the files in the audio data set folders we [previously downloaded](Lab-0.-Setting-up#download-datasets).
 
 ### The Data
-The Cats-Vs-Dogs dataset is a simple audio at a set that has two classes, sounds of cats meowing and of dogs barking. The data was created to have an easy binary example of how classification can work. The data set is a bout 1.5Gb large and has samples of varying length. The samples are all wav files with at least 16bit and at least 44.1 kHz sampling rate. Most will have a sampling rate of 48 kHz and a bit depth off 24bit.
+The Cats-Vs-Dogs dataset is a simple audio at a set that has two classes, sounds of cats meowing and of dogs barking. The data was created to have an easy binary example of how classification can work. The data set is a bout 1.5Gb large and has samples of varying length. The samples are all wav files with at least 16 bit depth and at least 44.1 kHz sampling rate. Most will have a sampling rate of 48 kHz and a bit depth of 24.
 
-
-While the bit depth is not as important (noise is a good thing for neural nets) the sampling rate is very important. The higher the [niquist frequency](wikipedia.org) the more information can be displayed in the Spectrogram.
+While high bit depth is not as important (noise is a good thing for neural nets), the sampling rate is very important. The higher the [niquist frequency](wikipedia.org), the more information can be displayed in the Spectrogram.
 
 ### Collection
 
 This data set was collected from [freesound.org](freesound.org). Most of the sounds are under public license and have been recorded on very different audio gear, in different contexts etc. 
 
 ### Data Structure
-We define classes of data by folders--that is, data that should be classified similarly are put in the same file folder. If you later want to change the types of thing you want to distinguish, you just change the data file in the folders.
+We define classes of data by sorting different classes into different folders; data that should be classified in the same class are put in the same file folder. If you later want to change the classifications of things you want to distinguish, you just change the data file in the folders.
 
 For Cats vs. Dogs, the data folders look like this:
 ``` shell
@@ -22,12 +21,12 @@ AudioData/
     └── Dogs
 ````
 
-Take a little time to look at the number of files, and look at some of the files. How many files are there? How big are they? Are they tightly clipped around barks and meows?
+Take a little time to look at the number of files, and try playing at some of the files. How many files are there? How big are they? Are they tightly clipped around barks and meows?
 
 ## Generating Spectrums
-One of the field neural networks in their current form are very good at are detecting images. The convolutional Neural Networks (CNNs) that are being used for image recognition have become almost ubiquitous and are therefore very easy to play with. 
+Neural networks are currently very good at are detecting images. The Convolutional Neural Networks (CNNs) that are being used for image recognition have become almost ubiquitous and are therefore very easy to play with. 
 
-Ironically, then, one of the best ways to perform classification of audio data convert our audio into spectrograms, which is essentially an image representation of a little audio snippet. After we generate these audio-images, we can retrain any standard image classifier to work with our images and help us classify our audio data. 
+Ironically, then, one of the best ways to perform classification of audio data convert our audio into spectrograms, a visual representation of audio snippets. After we generate these audio-images, we can retrain any standard image classifier to work with our images and help us classify our audio data. 
 
 So! the first step is to compute images from the audio data.
 
@@ -46,11 +45,13 @@ GeneratingSpectrums.ipynb	SpectrumsSettingsTool.ipynb
 GeneratingSpectrums_edit.ipynb	Standard.SpecVar
 $ jupyter notebook GeneratingSpectrums.ipynb 
 ````
+
 Other ways of launching the GeneratingSpectrums notebook will be demonstrated in lecture.
 
 Run the first two cells,  which load libraries and define folder paths, by making sure that the first one is selected (remember the green or blue line on the left side mean *edit* or *command*) and press `shift+return` twice. 
 
 It might take a while but you should see the number in the top left corner, next to the cell change from empty to a star to a number. Something like this 
+
 ```python
 In []: # This code block has not been executed.
 
