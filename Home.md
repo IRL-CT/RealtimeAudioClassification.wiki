@@ -11,10 +11,10 @@ In this workshop, we will teach you how to design audio classifiers using neural
 | Time | Monday | Tuesday | Wednesday | Thursday | Friday |
 | ------------- | ------------- |------------- |------------- |------------- |------------- |
 | 9am | Introductions  | Review/Q&A | Review/Q&A | Review/Q&A | Review/Q&A |
-| 10-noon | Neural Nets  | Collecting & Analyzing Sounds | Group-making | Applications of AI for Sound | Project time |
+| 10-noon | Neural Nets  | Collecting & Analyzing Sounds, Introduce Final Project | Group-making | Applications of AI for Sound | Project time |
 | noon-1:30 | Lunch  | Lunch | Lunch  | Lunch  | Lunch  |
-|1:30-3:30 | Lab Setup | Introduce Final Project | Designing Interaction  | Final Project | Project Time/ Show and Tell |
-|3:30-5pm| Cats & Dogs Lab| Home Sounds Dataset Activity| Wizard Lab | Final Project | Happy Hour |
+|1:30-3:30 | Lab Setup | Home Sounds Dataset Activity| Designing Interaction  | Final Project | Project Time/ Show and Tell |
+|3:30-4pm| Cats & Dogs Lab| Home Sounds Dataset Activity| Wizard Lab | Final Project | Happy Hour |
 
 ## Labs
 
