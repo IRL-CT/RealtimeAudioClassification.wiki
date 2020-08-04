@@ -14,7 +14,7 @@ One thing that we will experiment with is using different audio collection tools
 
 One thing that will be important will be to record how the data is collected, and what the data is of, so take notes before or after so we can describe the process clearly.
 
-We will set up a Google Drive to upload the data to, but the data will want to be labelled and sorted sensibly.
+We have set up a [Google Drive](https://drive.google.com/drive/folders/1Q9sKbkIkS5hyrZ8LhRbxKBB1jSmiYg8N?usp=sharing) to upload the data to, but we need to figure out the classification structure in advance rather than just upload a bunch of unlabelled files.
 
 ## Quality
 
@@ -23,7 +23,7 @@ It is always possible to degrade a sound file after it is captured, so we will a
 ## Labelling
 
 1. Synchronize the time and date on the recorder so that it matches the time and date of your phone. 
-2. We recommend taking a quick reminder photo at each site that audio is recorded. This will help you to remember what the audio clips are of, and will provide a geotag.
+2. *We recommend taking a quick reminder photo at each site that audio is recorded.* This will help you to remember what the audio clips are of, and will provide a geotag.
 3. Make sure geotagging is turned on!
 
 
@@ -37,7 +37,7 @@ Sounds uploaded to the [freesound](http://freesound.org) site have the following
 
 ## Test run
 
-An important thing to do before setting out is to record some clips around CCRMA, come back, upload the data, and check the sound quality. This helps to make sure that you do not come back from your treks empty-handed, and gives everyone some practice with the overall data capture workflow.
+An important thing to do before setting out is to record some test clips around your computer, upload the data, and check the sound quality. This helps to make sure that you do not come back from your treks empty-handed, and gives everyone some practice with the overall data capture workflow.
 
 Download the snapshots from the phone and the audio files. The synchronized timestamps for "date created" should help you match the image to the sound file.
 
@@ -45,4 +45,4 @@ Download the snapshots from the phone and the audio files. The synchronized time
 
 Go collect data!
 
--->[NEXT](Lab-2b.-Making-the-Stanford-Sounds-Dataset)
+-->[NEXT](Lab-2b.-Making-the-Home-Sounds-Dataset)
