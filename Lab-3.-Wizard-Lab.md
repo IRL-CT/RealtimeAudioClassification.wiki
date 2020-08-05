@@ -13,5 +13,7 @@ After you figure out what you'd like to sense and what you'd like to do in respo
 The other person plays the part of the computer: what can the machine listen for? how should the machine react? Are there short-cuts? It is fine to play sounds, talk or put things on the Discord screen using paper and pen.
 
 ## Design Documentation
-Write out, using a flow chart, storyboard or script, how you would like the interaction to go. 
+Write out, using a [flow chart](http://www.jjg.net/ia/visvocab/), [storyboard](https://www.nngroup.com/articles/storyboards-visualize-ideas/) or [script](https://www.researchgate.net/publication/221331910_Moving_bodies_social_selves_movement-oriented_personas_and_scenarios/figures?lo=1), your choice, how you would like the interaction to go.
+
+Bonus points if you can make a little [video prototype](https://www.lri.fr/~anab/teaching/M2Pro-DEIS/DEIS-III-VideoPrototype.pdf)! 
 
