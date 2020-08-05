@@ -1,0 +1,11 @@
+Integrating classification into a larger interaction can be challenging. Very often, we get focused on the recognition, and lose sight of the larger context in which we'd like to use it. It's a good idea to prototype interactions in advance so that we have a good feeling for what it is we'd like to design.
+
+Find a partner. (This is just for this lab.) Set up a 1:1 conversation using Discord.
+
+Copy the template for the [Interaction Design Tool](https://docs.google.com/presentation/d/11UXTbFalNd4dS3IoddneqDssqzGIF5h_Kar7qsuiqL8/edit?usp=sharing), and work through the tool for a few different ideas.
+
+After you figure out what you'd like to sense and what you'd like to do in response, try to work through interaction. Where possible, have one person go to the site of the intended interaction, and walk through the steps as the user. 
+
+The other person plays the part of the computer: what can the machine listen for? how should the machine react? Are there short-cuts? It is fine to play sounds, talk or put things on the Discord screen using paper and pen.
+
+
