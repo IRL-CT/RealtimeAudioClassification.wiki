@@ -32,5 +32,5 @@ In this workshop, we will teach you how to design audio classifiers using neural
 
 Day 2 slides: [More on NNs](https://www.dropbox.com/s/uiybh870hwbi3fw/2020day2NN.pdf?dl=0)
 
-              [Collecting and Analyzing Sounds](https://www.dropbox.com/s/uiybh870hwbi3fw/2020day2NN.pdf?dl=0)
+[Collecting and Analyzing Sounds](https://www.dropbox.com/s/uiybh870hwbi3fw/2020day2NN.pdf?dl=0)
 
