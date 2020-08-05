@@ -1,4 +1,4 @@
-Integrating classification into a larger interaction can be challenging. Very often, we get focused on the recognition, and lose sight of the larger context in which we'd like to use it. It's a good idea to prototype interactions in advance so that we have a good feeling for what it is we'd like to design.
+Integrating classification into a larger interaction can be challenging. Very often, we get focused on the recognition, and lose sight of the larger context in which we'd like to use the recognition. It's a good idea to prototype interactions in advance so that we have a good feeling for what it is we'd like to design.
 
 Find a partner. (This is just for this lab.) Set up a 1:1 conversation using Discord.
 
