@@ -8,3 +8,10 @@ Contextual awareness in interaction design is becoming increasingly relevant as 
 * ... used the collected data to retrain a last layer of a neural network.
 * ... integrated the results of the classification into a (your) robotic system.
 * ... experimented with possible reactions, or behavior changes too the contextual sound. 
+
+## Workshop schedule 
+|                  Sunday                  |             Tuesday            |            Thursday            |                 Sunday                 |
+|:----------------------------------------:|:------------------------------:|:------------------------------:|:--------------------------------------:|
+|          Inspiration 11am - 12pm         |                                |                                |                                        |
+|        Tools and "How to" 1pm-2pm        | Supervised building 5pm-6:30pm | Supervised building 5pm-6:30pm |          Finishing up 1pm-4pm          |
+| Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & drinks 4pm-~7pm |
