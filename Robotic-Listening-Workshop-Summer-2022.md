@@ -14,4 +14,4 @@ Contextual awareness in interaction design is becoming increasingly relevant as 
 |:----------------------------------------:|:------------------------------:|:------------------------------:|:--------------------------------------:|
 |          Inspiration 11am - 12pm         |                                |                                |                                        |
 |        Tools and "How to" 1pm-2pm        | Supervised building 5pm-6:30pm | Supervised building 5pm-6:30pm |          Finishing up 1pm-4pm          |
-| Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & drinks 4pm-~7pm |
+| Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & Drinks 4pm-~7pm |
