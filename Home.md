@@ -1,3 +1,4 @@
+# Robotic-Listening-Workshop-Summer-2022
 Robots need to understand context to do their job well. The understanding of auditory context in a social setting can enable robots to perform self-directed action and to initiate interactions. This workshop is an introduction enabling robots to recognize and respond to contextual sound cues and to design appropriate behaviors and interactions in reaction.  We will integrate interactive sound recognition capability into simple robots. People with existing robot platforms are invited to bring their own robot to work with; we will provide basic robots to everyone else.
 
 
