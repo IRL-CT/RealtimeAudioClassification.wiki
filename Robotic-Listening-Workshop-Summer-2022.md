@@ -2,9 +2,9 @@ Robots need to understand context to do their job well. The understanding of aud
 
 
 ## In the workshop, we will:
-... explore the interaction design space for robots in the acoustic context.
-... explore how to collect datasets and use them for (re)training Neural Nets for your interaction concept.
-... build a robot system that can react and move to the auditory cues.
+ * ... explore the interaction design space for robots in the acoustic context.
+ * ... explore how to collect datasets and use them for (re)training Neural Nets for your interaction concept.
+* ... build a robot system that can react and move to the auditory cues.
 
 This workshop is set up as two Sunday sessions with two mid-week evening building and crit sessions. This is intended to make attendance possible for working professionals.
 
@@ -12,7 +12,7 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 |                  Sunday (August 7th)                  |             Tuesday  (August 9th)           |            Thursday  (August 11th)           |                 Sunday (August 14th)                 |
 |:----------------------------------------:|:------------------------------:|:------------------------------:|:--------------------------------------:|
 |          Inspiration 11am - 12pm         |                                |                                |                                        |
-|        Tools and "How to" 1pm-2pm        | Supervised building 5pm-6:30pm | Supervised building 5pm-6:30pm |          The best work always happens at the last minute 1pm-4pm          |
+|        Tools and "How to" 1pm-2pm        | Supervised building 5pm-6:30pm | Supervised building 5pm-6:30pm |          *The best work always happens at the last minute* 1pm-4pm          |
 | Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & Drinks 4pm-~7pm |
 
 ## Details:
