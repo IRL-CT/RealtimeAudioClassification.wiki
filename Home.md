@@ -21,7 +21,7 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 **Requirements:** Laptop
 **Intended Audience:** Roboticists, Researchers, Hobbyists, Tinkerers
 **Format:** This workshop will feature evening workshop hours (see above for specific hours)
-**Workshop fee:** $100 registration fee plus $100 for materials kit
+**Workshop fee:** $100 registration fee plus $150 for materials kit
 
 ## Bio:
 [Guy Hoffman](http://guyhoffman.com/) is an Associate Professor in the Sibley School of Mechanical and Aerospace Engineering at Cornell University. His research group studies the engineering and social aspects of interactions between humans and robots with the goal of designing robots that best support human values. He holds a PhD from the MIT Media Lab, and an MS in Computer Science from Tel Aviv University.
