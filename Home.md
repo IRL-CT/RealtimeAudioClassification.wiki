@@ -13,7 +13,7 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 |                  Sunday (August 7th)                  |             Tuesday  (August 9th)           |            Thursday  (August 11th)           |                 Sunday (August 14th)                 |
 |:----------------------------------------:|:------------------------------:|:------------------------------:|:--------------------------------------:|
 |          Inspiration 11am - 12pm         |                                |                                |                                        |
-|        Tools and "How to" 1pm-2pm        | Supervised building 5pm-6:30pm | Supervised building 5pm-6:30pm |          *Finalizing projects* 1pm-4pm          |
+|        Tools and "How to" 1pm-2pm        | Robot building + clinic 5pm-6:30pm | Robot building + clinic 5pm-6:30pm |          *Finalizing projects* 1pm-4pm          |
 | Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & Drinks 4pm-~7pm |
 
 ## Details:
